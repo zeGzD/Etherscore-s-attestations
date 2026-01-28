@@ -1,0 +1,15 @@
+{
+    "remappings": [
+        "@openzeppelin/=./node_modules/@openzeppelin/",
+        "@ethereum-attestation-service/=./node_modules/@ethereum-attestation-service/"
+    ],
+    "viaIR": true,
+    "optimizer": {
+        "enabled": true,
+        "runs": 800,
+        "details": {
+            "deduplicate": true,
+            "yul": true
+        }
+    }
+}

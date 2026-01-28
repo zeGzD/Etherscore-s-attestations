@@ -1,0 +1,37 @@
+{
+    "name": "smart-contract-for-attestations",
+    "version": "0.0.1",
+    "scripts": {
+        "start:node": "npx hardhat node",
+        "deploy:base-sepolia": "npx hardhat run scripts/deploy.js --network base_sepolia",
+        "deploy:op-sepolia": "npx hardhat run scripts/deploy.js --network op_sepolia"
+    },
+    "devDependencies": {
+        "@ethereum-attestation-service/eas-contracts": "^1.8.0",
+        "@ethereum-attestation-service/eas-sdk": "^2.7.0",
+        "@ethersproject/providers": "^5.7.2",
+        "@nomicfoundation/hardhat-chai-matchers": "^2.0.8",
+        "@nomicfoundation/hardhat-ethers": "^3.0.8",
+        "@nomicfoundation/hardhat-network-helpers": "^1.0.12",
+        "@nomicfoundation/hardhat-verify": "^2.0.13",
+        "@openzeppelin/contracts": "^5.1.0",
+        "@openzeppelin/hardhat-upgrades": "^3.5.0",
+        "bignumber": "^1.1.0",
+        "bignumber.js": "^9.1.2",
+        "chai-bignumber": "^3.1.0",
+        "dotenv": "^16.4.5",
+        "ethers": "^6.13.4",
+        "hardhat": "^2.22.16",
+        "hardhat-contract-sizer": "^2.10.0",
+        "hardhat-gas-reporter": "^2.2.1",
+        "solhint": "^5.0.3",
+        "solidity-coverage": "^0.8.13",
+        "solidity-docgen": "^0.6.0-beta.36"
+    },
+    "dependencies": {
+        "eas-v0.26": "npm:@ethereum-attestation-service/eas-contracts@0.26.3",
+        "eas-v1.0.0": "npm:@ethereum-attestation-service/eas-contracts@1.0.0-beta.1",
+        "eas-v1.2.0": "npm:@ethereum-attestation-service/eas-contracts@1.2.3-beta.0",
+        "eas-v1.3.0": "npm:@ethereum-attestation-service/eas-contracts@1.8.0"
+    }
+}

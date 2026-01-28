@@ -1,0 +1,21 @@
+.vscode/*
+.history/
+
+address.json
+verify.txt
+tmp
+
+node_modules
+
+coverage.json
+typechain
+typechain-types
+docs
+graph
+
+#Hardhat files
+cache
+src
+artifacts
+.env
+.prettierrc
